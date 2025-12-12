@@ -1,0 +1,17 @@
+2020-09-07 16:24:18,662 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:24:18,682 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:24:18,686 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:24:18,686 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:24:18,686 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:24:18,726 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:24:20,297 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:24:21,309 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:24:21,333 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:24:21,381 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:24:29,364 - instabot version: 0.117.0 (api_photo) - ERROR - Photo Upload failed with the following response: <Response [400]>
+2020-09-07 16:24:29,408 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\123.png' is not uploaded.

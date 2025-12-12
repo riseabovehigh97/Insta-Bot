@@ -1,0 +1,18 @@
+2020-07-16 00:44:50,393 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-07-16 00:44:50,393 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-07-16 00:44:50,393 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-07-16 00:44:50,393 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-07-16 00:44:50,393 - instabot version: 0.117.0 (api_login) - INFO - Recovery from C:\Users\Ali\Desktop\InstaBot\Bot/config/usmanaslam406_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=78b2d486-2bd5-4d3c-8472-dbcb4604e191
+- uuid=5ff36a36-5051-41f7-8035-f1b1f1fe934b
+- client_session_id=cc0b3e06-4a38-4675-9860-75d7a07cb48e
+- device_id=android-f0522cd16f3458a1
+2020-07-16 00:44:50,403 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-07-16 00:44:51,894 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-07-16 00:44:52,638 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-07-16 00:44:52,668 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'usmanaslam406'!
+2020-07-16 00:44:52,673 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: C:\Users\Ali\Desktop\InstaBot\Bot/config/usmanaslam406.checkpoint
+2020-07-16 00:45:20,144 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: media/configure/? returned response: <Response [200]>
+2020-07-16 00:45:20,889 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/expose/ returned response: <Response [200]>
+2020-07-16 00:45:20,889 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'C:\Users\Ali\Desktop\InstaBot\1.jpg' is uploaded.

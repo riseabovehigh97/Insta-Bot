@@ -1,0 +1,343 @@
+2020-09-07 16:00:21,213 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:00:21,229 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:00:21,269 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:00:21,269 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:00:21,269 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=766aa4db-6c1a-45c8-a21e-508376115061
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:00:21,290 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:00:23,226 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [403]>
+2020-09-07 16:00:23,226 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-09-07 16:00:23,226 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-09-07 16:00:23,843 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [403]>
+2020-09-07 16:00:23,843 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-09-07 16:00:23,843 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-09-07 16:00:24,452 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: direct_v2/ranked_recipients/ returned response: <Response [403]>
+2020-09-07 16:00:24,452 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-09-07 16:00:24,452 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-09-07 16:00:25,065 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: direct_v2/ranked_recipients/ returned response: <Response [403]>
+2020-09-07 16:00:25,065 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-09-07 16:00:25,065 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-09-07 16:00:25,729 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: direct_v2/inbox/ returned response: <Response [403]>
+2020-09-07 16:00:25,729 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-09-07 16:00:25,733 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-09-07 16:00:26,368 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: direct_v2/get_presence/ returned response: <Response [403]>
+2020-09-07 16:00:26,368 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-09-07 16:00:26,368 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-09-07 16:00:26,967 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: news/inbox/?limited_activity=true&show_su=true returned response: <Response [403]>
+2020-09-07 16:00:26,967 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-09-07 16:00:26,967 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-09-07 16:00:27,564 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: users/profile_notice/ returned response: <Response [403]>
+2020-09-07 16:00:27,564 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-09-07 16:00:27,564 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-09-07 16:00:28,118 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: discover/explore/ returned response: <Response [403]>
+2020-09-07 16:00:28,122 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-09-07 16:00:28,122 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-09-07 16:00:28,142 - instabot version: 0.117.0 (api) - INFO - Login flow failed, the cookie is broken. Relogin again.
+2020-09-07 16:00:28,150 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:00:28,150 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:00:28,150 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:00:28,154 - instabot version: 0.117.0 (api_login) - INFO - Not yet logged in starting: PRE-LOGIN FLOW!
+2020-09-07 16:00:28,775 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: accounts/get_prefill_candidates/ returned response: <Response [200]>
+2020-09-07 16:00:29,427 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/sync/ returned response: <Response [200]>
+2020-09-07 16:00:30,028 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: launcher/sync/ returned response: <Response [200]>
+2020-09-07 16:00:30,627 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: accounts/contact_point_prefill/ returned response: <Response [200]>
+2020-09-07 16:00:32,478 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: accounts/login/ returned response: <Response [200]>
+2020-09-07 16:00:32,478 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:00:32,482 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: True
+2020-09-07 16:00:33,133 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/sync/ returned response: <Response [200]>
+2020-09-07 16:00:33,771 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: launcher/sync/ returned response: <Response [200]>
+2020-09-07 16:00:34,386 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: zr/token/result/?device_id=android-5f51ffa9047305f6&token_hash=&custom_device_id=android-5f51ffa9047305f6&fetch_reason=token_expired returned response: <Response [200]>
+2020-09-07 16:00:35,009 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: multiple_accounts/get_account_family/ returned response: <Response [200]>
+2020-09-07 16:00:35,622 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/sync/ returned response: <Response [200]>
+2020-09-07 16:00:36,674 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: igtv/browse_feed/?prefetch=1 returned response: <Response [200]>
+2020-09-07 16:00:37,260 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: creatives/ar_class/ returned response: <Response [200]>
+2020-09-07 16:00:38,305 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:00:39,777 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:00:40,377 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: media/blocked/ returned response: <Response [200]>
+2020-09-07 16:00:41,433 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: news/inbox/ returned response: <Response [200]>
+2020-09-07 16:00:42,038 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: loom/fetch_config/ returned response: <Response [200]>
+2020-09-07 16:00:43,957 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: scores/bootstrap/users/?surfaces=["autocomplete_user_list","coefficient_besties_list_ranking","coefficient_rank_recipient_user_suggestion","coefficient_ios_section_test_bootstrap_ranking","coefficient_direct_recipients_ranking_variant_2"] returned response: <Response [200]>
+2020-09-07 16:00:44,681 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: business/eligibility/get_monetization_products_eligibility_data/?product_types=branded_content returned response: <Response [200]>
+2020-09-07 16:00:45,282 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: business/branded_content/should_require_professional_account/ returned response: <Response [200]>
+2020-09-07 16:00:45,956 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: linked_accounts/get_linkage_status/ returned response: <Response [200]>
+2020-09-07 16:00:46,555 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: locations/request_country/ returned response: <Response [200]>
+2020-09-07 16:00:47,166 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: qp/get_cooldowns/?signed_body=signed_body=4b9c516a5410a3bc128e09c6104a7f042146b9c2023870560c63a43a7f66781c.4&ig_sig_key_version=4&ig_sig_key_version=4 returned response: <Response [200]>
+2020-09-07 16:00:47,927 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: users/arlink_download_info/?version_override=2.2.1 returned response: <Response [200]>
+2020-09-07 16:00:48,657 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: users/2033130243/info/ returned response: <Response [200]>
+2020-09-07 16:00:49,304 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: direct_v2/get_presence/ returned response: <Response [200]>
+2020-09-07 16:00:50,877 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: direct_v2/inbox/?visual_message_return_type=unseen&thread_message_limit=10&persistentBadging=true&limit=20 returned response: <Response [200]>
+2020-09-07 16:00:51,451 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: direct_v2/inbox/?visual_message_return_type=unseen&persistentBadging=true&limit=0 returned response: <Response [200]>
+2020-09-07 16:00:52,344 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: discover/topical_explore/?is_prefetch=true&omit_cover_media=true&use_sectional_payload=true&timezone_offset=0&session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624&include_fixed_destinations=true returned response: <Response [200]>
+2020-09-07 16:00:52,948 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: notifications/badge/ returned response: <Response [200]>
+2020-09-07 16:00:53,638 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qp/batch_fetch/ returned response: <Response [200]>
+2020-09-07 16:00:53,654 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:01:00,990 - instabot version: 0.117.0 (api_photo) - ERROR - Photo Upload failed with the following response: <Response [403]>
+2020-09-07 16:01:00,994 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\abc.jpg' is not uploaded.
+2020-09-07 16:01:43,628 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:01:43,632 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:01:43,632 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:01:43,632 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:01:43,636 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:01:43,652 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:01:45,086 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:01:46,165 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:01:46,189 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:01:46,197 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:01:53,443 - instabot version: 0.117.0 (api_photo) - ERROR - Photo does not have a compatible photo aspect ratio.
+2020-09-07 16:01:53,451 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\1.jpg' is not uploaded.
+2020-09-07 16:02:32,474 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:02:32,478 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:02:32,482 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:02:32,482 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:02:32,482 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:02:32,498 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:02:33,840 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:02:34,898 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:02:34,918 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:02:34,926 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:03:01,188 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: media/configure/? returned response: <Response [200]>
+2020-09-07 16:03:01,784 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/expose/ returned response: <Response [200]>
+2020-09-07 16:03:01,784 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\grapes.jpg' is uploaded.
+2020-09-07 16:04:12,581 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:04:12,605 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:04:12,605 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:04:12,609 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:04:12,609 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:04:12,633 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:04:13,932 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:04:14,912 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:04:14,936 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:04:14,948 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:04:22,244 - instabot version: 0.117.0 (api_photo) - ERROR - Photo does not have a compatible photo aspect ratio.
+2020-09-07 16:04:22,260 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\12.jpg' is not uploaded.
+2020-09-07 16:06:12,635 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:06:12,643 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:06:12,647 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:06:12,647 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:06:12,647 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:06:12,665 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:06:14,122 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:06:15,102 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:06:15,126 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:06:15,146 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:06:52,286 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:06:52,290 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:06:52,294 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:06:52,294 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:06:52,294 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:06:52,342 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:06:53,822 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:06:54,959 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:06:54,983 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:06:54,999 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:07:03,062 - instabot version: 0.117.0 (api_photo) - ERROR - Photo Upload failed with the following response: <Response [400]>
+2020-09-07 16:07:03,082 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\123.png' is not uploaded.
+2020-09-07 16:08:30,616 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:08:30,628 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:08:30,629 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:08:30,630 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:08:30,630 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:08:30,641 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:08:32,090 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:08:33,201 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:08:33,225 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:08:33,241 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:08:59,068 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: media/configure/? returned response: <Response [200]>
+2020-09-07 16:08:59,653 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/expose/ returned response: <Response [200]>
+2020-09-07 16:08:59,653 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\1.jpg' is uploaded.
+2020-09-07 16:10:32,835 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:10:32,843 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:10:32,847 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:10:32,847 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:10:32,847 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:10:32,867 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:10:34,187 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:10:35,187 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:10:35,211 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:10:35,231 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:11:01,835 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: media/configure/? returned response: <Response [200]>
+2020-09-07 16:11:02,449 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/expose/ returned response: <Response [200]>
+2020-09-07 16:11:19,183 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:11:19,211 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:11:19,219 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:11:19,223 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:11:19,227 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:11:19,267 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:11:20,898 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:11:21,884 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:11:21,904 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:11:21,928 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:11:47,447 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: media/configure/? returned response: <Response [200]>
+2020-09-07 16:11:48,059 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/expose/ returned response: <Response [200]>
+2020-09-07 16:11:48,063 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\1.jpg' is uploaded.
+2020-09-07 16:12:31,557 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:12:31,605 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:12:31,610 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:12:31,613 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:12:31,615 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:12:31,679 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:12:33,094 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:12:34,166 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:12:34,190 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:12:34,222 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:12:59,422 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: media/configure/? returned response: <Response [200]>
+2020-09-07 16:13:00,025 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/expose/ returned response: <Response [200]>
+2020-09-07 16:13:00,029 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\12.jpg' is uploaded.
+2020-09-07 16:14:13,994 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:14:14,006 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:14:14,010 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:14:14,010 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:14:14,010 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:14:14,030 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:14:15,514 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:14:16,566 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:14:16,589 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:14:16,617 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:14:42,582 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: media/configure/? returned response: <Response [200]>
+2020-09-07 16:14:43,184 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/expose/ returned response: <Response [200]>
+2020-09-07 16:14:43,188 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\123.png' is uploaded.
+2020-09-07 16:17:28,619 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:17:28,639 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:17:28,639 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:17:28,639 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:17:28,643 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:17:28,680 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:17:30,170 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:17:31,167 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:17:31,187 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:17:31,219 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:17:38,589 - instabot version: 0.117.0 (api_photo) - ERROR - Photo does not have a compatible photo aspect ratio.
+2020-09-07 16:17:38,621 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\1234.png' is not uploaded.
+2020-09-07 16:18:16,588 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:18:16,600 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:18:16,604 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:18:16,608 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:18:16,608 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:18:16,654 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:18:18,145 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:18:19,188 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:18:19,212 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:18:19,260 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:18:28,477 - instabot version: 0.117.0 (api_photo) - ERROR - Photo Upload failed with the following response: <Response [400]>
+2020-09-07 16:18:28,509 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\1234.png' is not uploaded.
+2020-09-07 16:19:14,572 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:19:14,596 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:19:14,600 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:19:14,600 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:19:14,600 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:19:14,616 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:19:15,920 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:19:16,926 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:19:16,950 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:19:16,986 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:19:44,246 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: media/configure/? returned response: <Response [200]>
+2020-09-07 16:19:44,864 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/expose/ returned response: <Response [200]>
+2020-09-07 16:19:44,868 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\1234.png' is uploaded.
+2020-09-07 16:22:25,714 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:22:25,775 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:22:25,790 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:22:25,793 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:22:25,795 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:22:25,848 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:22:27,561 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:22:28,541 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:22:28,561 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:22:28,601 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:22:35,818 - instabot version: 0.117.0 (api_photo) - ERROR - Photo Upload failed with the following response: <Response [400]>
+2020-09-07 16:22:35,862 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\123.png' is not uploaded.
+2020-09-07 16:24:18,662 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-09-07 16:24:18,682 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-09-07 16:24:18,686 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-09-07 16:24:18,686 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-09-07 16:24:18,686 - instabot version: 0.117.0 (api_login) - INFO - Recovery from F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=b48b5af3-ce4e-4ced-9d48-399a4c2b8b2f
+- uuid=a4b0f220-1139-4575-acad-ab4d8783f0f4
+- client_session_id=91ef3090-f6e4-4012-bef1-2abe2e74b624
+- device_id=android-5f51ffa9047305f6
+2020-09-07 16:24:18,726 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-09-07 16:24:20,297 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-09-07 16:24:21,309 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-09-07 16:24:21,333 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'arsalan.ak47'!
+2020-09-07 16:24:21,381 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: F:\C+\Bots\InstaBot\Bot/config/arsalan.ak47.checkpoint
+2020-09-07 16:24:29,364 - instabot version: 0.117.0 (api_photo) - ERROR - Photo Upload failed with the following response: <Response [400]>
+2020-09-07 16:24:29,408 - instabot version: 0.117.0 (bot_photo) - INFO - Photo 'F:\C+\Bots\123.png' is not uploaded.

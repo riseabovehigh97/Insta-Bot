@@ -1,0 +1,89 @@
+2020-07-13 22:05:10,119 - instabot version: 0.117.0 (bot) - INFO - Instabot version: 0.117.0 Started
+2020-07-13 22:05:10,122 - instabot version: 0.117.0 (bot) - DEBUG - Bot imported from C:\Users\Ali\anaconda3\lib\site-packages\instabot\bot\bot.py
+2020-07-13 22:05:10,168 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-07-13 22:05:10,169 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-07-13 22:05:10,170 - instabot version: 0.117.0 (api_login) - INFO - Recovery from C:\Users\Ali\Desktop\InstaBot\Bot/config/usmanaslam406_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=78b2d486-2bd5-4d3c-8472-dbcb4604e191
+- uuid=5ff36a36-5051-41f7-8035-f1b1f1fe934b
+- client_session_id=1e242c41-a057-4231-9b21-0446fa0c9f84
+- device_id=android-f0522cd16f3458a1
+2020-07-13 22:05:10,174 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: False
+2020-07-13 22:05:11,914 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [403]>
+2020-07-13 22:05:11,914 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-07-13 22:05:11,915 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-07-13 22:05:12,532 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [403]>
+2020-07-13 22:05:12,532 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-07-13 22:05:12,533 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-07-13 22:05:13,196 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: direct_v2/ranked_recipients/ returned response: <Response [403]>
+2020-07-13 22:05:13,197 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-07-13 22:05:13,197 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-07-13 22:05:13,817 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: direct_v2/ranked_recipients/ returned response: <Response [403]>
+2020-07-13 22:05:13,817 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-07-13 22:05:13,817 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-07-13 22:05:14,486 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: direct_v2/inbox/ returned response: <Response [403]>
+2020-07-13 22:05:14,487 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-07-13 22:05:14,487 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-07-13 22:05:15,126 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: direct_v2/get_presence/ returned response: <Response [403]>
+2020-07-13 22:05:15,126 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-07-13 22:05:15,127 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-07-13 22:05:15,751 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: news/inbox/?limited_activity=true&show_su=true returned response: <Response [403]>
+2020-07-13 22:05:15,751 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-07-13 22:05:15,752 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-07-13 22:05:16,375 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: users/profile_notice/ returned response: <Response [403]>
+2020-07-13 22:05:16,375 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-07-13 22:05:16,376 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-07-13 22:05:16,971 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: discover/explore/ returned response: <Response [403]>
+2020-07-13 22:05:16,971 - instabot version: 0.117.0 (api) - DEBUG - Responsecode indicates error; response content: b'{"message": "login_required", "error_title": "You\'ve Been Logged Out", "error_body": "Please log back in.", "logout_reason": 7, "status": "fail"}'
+2020-07-13 22:05:16,971 - instabot version: 0.117.0 (api) - ERROR - Request returns 403 error!
+2020-07-13 22:05:16,994 - instabot version: 0.117.0 (api) - INFO - Login flow failed, the cookie is broken. Relogin again.
+2020-07-13 22:05:17,000 - instabot version: 0.117.0 (api_login) - DEBUG - Loading cookies
+2020-07-13 22:05:17,002 - instabot version: 0.117.0 (api_login) - DEBUG - Loading uuids
+2020-07-13 22:05:17,003 - instabot version: 0.117.0 (api_login) - INFO - Recovery from C:\Users\Ali\Desktop\InstaBot\Bot/config/usmanaslam406_uuid_and_cookie.json: COOKIE True - UUIDs True - TIMING, DEVICE and ...
+- user-agent=Instagram 117.0.0.28.123 Android (28/9.0; 420dpi; 1080x1920; OnePlus; ONEPLUS A3003; OnePlus3; qcom; en_US; 180322800)
+- phone_id=78b2d486-2bd5-4d3c-8472-dbcb4604e191
+- uuid=5ff36a36-5051-41f7-8035-f1b1f1fe934b
+- client_session_id=2ce36c59-25ec-40a2-badb-b2624cbd1de6
+- device_id=android-f0522cd16f3458a1
+2020-07-13 22:05:17,008 - instabot version: 0.117.0 (api_login) - INFO - Not yet logged in starting: PRE-LOGIN FLOW!
+2020-07-13 22:05:17,661 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: accounts/get_prefill_candidates/ returned response: <Response [200]>
+2020-07-13 22:05:18,303 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/sync/ returned response: <Response [200]>
+2020-07-13 22:05:18,919 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: launcher/sync/ returned response: <Response [200]>
+2020-07-13 22:05:19,543 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: accounts/contact_point_prefill/ returned response: <Response [200]>
+2020-07-13 22:05:23,740 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: accounts/login/ returned response: <Response [200]>
+2020-07-13 22:05:23,741 - instabot version: 0.117.0 (api) - INFO - Logged-in successfully as 'usmanaslam406'!
+2020-07-13 22:05:23,744 - instabot version: 0.117.0 (api_login) - INFO - LOGIN FLOW! Just logged-in: True
+2020-07-13 22:05:24,336 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/sync/ returned response: <Response [200]>
+2020-07-13 22:05:24,938 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: launcher/sync/ returned response: <Response [200]>
+2020-07-13 22:05:25,497 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: zr/token/result/?device_id=android-f0522cd16f3458a1&token_hash=&custom_device_id=android-f0522cd16f3458a1&fetch_reason=token_expired returned response: <Response [200]>
+2020-07-13 22:05:26,083 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: multiple_accounts/get_account_family/ returned response: <Response [200]>
+2020-07-13 22:05:26,670 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qe/sync/ returned response: <Response [200]>
+2020-07-13 22:05:27,302 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: igtv/browse_feed/?prefetch=1 returned response: <Response [200]>
+2020-07-13 22:05:27,846 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: creatives/ar_class/ returned response: <Response [200]>
+2020-07-13 22:05:28,524 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/reels_tray/ returned response: <Response [200]>
+2020-07-13 22:05:30,353 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: feed/timeline/ returned response: <Response [200]>
+2020-07-13 22:05:30,930 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: media/blocked/ returned response: <Response [200]>
+2020-07-13 22:05:31,997 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: news/inbox/ returned response: <Response [200]>
+2020-07-13 22:05:32,577 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: loom/fetch_config/ returned response: <Response [200]>
+2020-07-13 22:05:33,332 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: scores/bootstrap/users/?surfaces=["autocomplete_user_list","coefficient_besties_list_ranking","coefficient_rank_recipient_user_suggestion","coefficient_ios_section_test_bootstrap_ranking","coefficient_direct_recipients_ranking_variant_2"] returned response: <Response [200]>
+2020-07-13 22:05:33,947 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: business/eligibility/get_monetization_products_eligibility_data/?product_types=branded_content returned response: <Response [200]>
+2020-07-13 22:05:34,526 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: business/branded_content/should_require_professional_account/ returned response: <Response [200]>
+2020-07-13 22:05:35,078 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: linked_accounts/get_linkage_status/ returned response: <Response [200]>
+2020-07-13 22:05:35,641 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: locations/request_country/ returned response: <Response [200]>
+2020-07-13 22:05:36,314 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: qp/get_cooldowns/?signed_body=signed_body=4b9c516a5410a3bc128e09c6104a7f042146b9c2023870560c63a43a7f66781c.4&ig_sig_key_version=4&ig_sig_key_version=4 returned response: <Response [200]>
+2020-07-13 22:05:36,877 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: users/arlink_download_info/?version_override=2.2.1 returned response: <Response [200]>
+2020-07-13 22:05:37,680 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: users/37139012092/info/ returned response: <Response [200]>
+2020-07-13 22:05:38,299 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: direct_v2/get_presence/ returned response: <Response [200]>
+2020-07-13 22:05:38,977 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: direct_v2/inbox/?visual_message_return_type=unseen&thread_message_limit=10&persistentBadging=true&limit=20 returned response: <Response [200]>
+2020-07-13 22:05:39,584 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: direct_v2/inbox/?visual_message_return_type=unseen&persistentBadging=true&limit=0 returned response: <Response [200]>
+2020-07-13 22:05:41,661 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: discover/topical_explore/?is_prefetch=true&omit_cover_media=true&use_sectional_payload=true&timezone_offset=0&session_id=2ce36c59-25ec-40a2-badb-b2624cbd1de6&include_fixed_destinations=true returned response: <Response [200]>
+2020-07-13 22:05:42,232 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: notifications/badge/ returned response: <Response [200]>
+2020-07-13 22:05:42,915 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: qp/batch_fetch/ returned response: <Response [200]>
+2020-07-13 22:05:42,938 - instabot version: 0.117.0 (bot_checkpoint) - DEBUG - Loading Checkpoint file from: C:\Users\Ali\Desktop\InstaBot\Bot/config/usmanaslam406.checkpoint
+2020-07-13 22:05:43,656 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: users/zahra_rizvi_135/usernameinfo/ returned response: <Response [200]>
+2020-07-13 22:05:44,258 - instabot version: 0.117.0 (bot_follow) - INFO - Going to follow `user_id` 2160076902.
+2020-07-13 22:05:44,261 - instabot version: 0.117.0 (api) - DEBUG - post data: {"user_id": "2160076902", "radio_type": "wifi-none", "device_id": "android-f0522cd16f3458a1", "_uuid": "5ff36a36-5051-41f7-8035-f1b1f1fe934b", "_uid": "37139012092", "_csrftoken": "e8WnyTZyVm2EuNtstE3MT01BQaMdHNqL"}
+2020-07-13 22:05:45,369 - instabot version: 0.117.0 (api) - DEBUG - POST to endpoint: friendships/create/2160076902/ returned response: <Response [200]>
+2020-07-13 22:05:45,370 - instabot version: 0.117.0 (bot_follow) - INFO - Followed `user_id` 2160076902.
+2020-07-13 22:05:46,226 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: users/37139012092/info/ returned response: <Response [200]>
+2020-07-13 22:05:46,979 - instabot version: 0.117.0 (api) - DEBUG - GET to endpoint: friendships/37139012092/following/?max_id=&ig_sig_key_version=4&rank_token=37139012092_5ff36a36-5051-41f7-8035-f1b1f1fe934b returned response: <Response [200]>
